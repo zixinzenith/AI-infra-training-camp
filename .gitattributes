@@ -1,0 +1,12 @@
+# GitHub Linguist overrides.
+#
+# The trees below are upstream snapshots distributed as course handout material for
+# the team tracks (see assignment02/team/*/TASK.md), not code written here:
+#   - FlashKDA/      : MoonshotAI/FlashKDA snapshot, pinned commit 1ce47ea
+#   - fla_kda_ref/   : fla-org/flash-linear-attention fla/ops/kda/ snapshot
+#   - vllm_msa_ref/  : vLLM MiniMax M3 block-sparse GQA decode kernels
+# Marking them vendored keeps them out of this repo's language statistics, so the
+# stats reflect the kernels actually written here (assignment01/cuda, assignment02/cuda).
+assignment02/team/c1_flashkda/FlashKDA/**     linguist-vendored
+assignment02/team/c1_flashkda/fla_kda_ref/**  linguist-vendored
+assignment02/team/c2_msa_decode/vllm_msa_ref/** linguist-vendored
